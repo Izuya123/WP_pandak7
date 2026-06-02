@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WP_PANDAK</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#eef2f7;
+}
+
+header{
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+color:white;
+padding:15px;
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.menu-btn{
+font-size:30px;
+cursor:pointer;
+}
+
+.sidebar{
+position:fixed;
+top:0;
+left:-270px;
+width:270px;
+height:100%;
+background:white;
+box-shadow:0 0 15px rgba(0,0,0,.2);
+transition:.3s;
+z-index:1000;
+overflow-y:auto;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.sidebar-header{
+background:#2563eb;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.close-btn{
+font-size:25px;
+cursor:pointer;
+}
+
+.sidebar a{
+display:block;
+padding:15px 20px;
+text-decoration:none;
+color:#333;
+border-bottom:1px solid #eee;
+}
+
+.sidebar a:hover{
+background:#f1f5f9;
+}
+
+.page{
+display:none;
+padding:20px;
+}
+
+.page.active{
+display:block;
+}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#3b82f6);
+color:white;
+text-align:center;
+padding:60px 20px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.anggota-list{
+list-style:none;
+line-height:2;
+font-size:18px;
+}
+
+.album{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:15px;
+}
+
+.album img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.album img:hover{
+transform:scale(1.03);
+}
+
+.sosmed-btn{
+display:block;
+padding:15px;
+border-radius:12px;
+text-decoration:none;
+color:white;
+font-size:18px;
+text-align:center;
+margin-bottom:10px;
+}
+
+.instagram{
+background:#E1306C;
+}
+
+footer{
+margin-top:20px;
+background:#2563eb;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+
+<div class="sidebar-header">
+<h2>WP_PANDAK</h2>
+<span class="close-btn" onclick="toggleMenu()">✖</span>
+</div>
+
+<a href="#" onclick="showPage('beranda')">🏠 Beranda</a>
+<a href="#" onclick="showPage('tentang')">ℹ️ Tentang</a>
+<a href="#" onclick="showPage('anggota')">👥 Anggota</a>
+<a href="#" onclick="showPage('album')">📸 Album</a>
+<a href="#" onclick="showPage('sosmed')">📱 Media Sosial</a>
+
+</div>
+
+<!-- Header -->
+<header>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+<h2>WP_PANDAK</h2>
+</header>
+
+<!-- BERANDA -->
+<div id="beranda" class="page active">
+
+<div class="hero">
+<h1>WP_PANDAK</h1>
+<p>Tempat Nongkrong Orang² Keren</p>
+</div>
+
+<div class="card">
+<h2>Selamat Datang</h2>
+<br>
+<p>
+WP_PANDAK adalah tempat berkumpul orang² keren,
+solid, dan penuh cerita seru. Tempat untuk
+bersantai, berbagi pengalaman, menjalin
+pertemanan, dan mengabadikan momen bersama.
+</p>
+</div>
+
+</div>
+
+<!-- TENTANG -->
+<div id="tentang" class="page">
+
+<div class="card">
+<h2>Tentang WP_PANDAK</h2>
+<br>
+<p>
+WP_PANDAK telah berdiri lebih dari 5 tahun dan
+menjadi tempat nongkrong favorit bagi para anggota.
+Dengan suasana yang solid, santai, dan penuh
+kebersamaan, WP_PANDAK terus menjadi wadah untuk
+berbagi cerita, pengalaman, dan momen berharga
+bersama.
+</p>
+</div>
+
+</div>
+
+<!-- ANGGOTA -->
+<div id="anggota" class="page">
+
+<div class="card">
+<h2>Anggota WP_PANDAK</h2>
+<br>
+
+<ul class="anggota-list">
+
+<li>👑 Angga (Founder)</li>
+
+<br>
+
+<li>👤 Zhaki</li>
+<li>👤 Dimas</li>
+<li>👤 Ghio</li>
+<li>👤 Dio</li>
+<li>👤 Dedek</li>
+<li>👤 Rafi</li>
+<li>👤 Repan</li>
+<li>👤 Wapiq</li>
+<li>👤 Zakir</li>
+<li>👤 Riyan</li>
+<li>👤 Azan</li>
+<li>👤 Arman</li>
+<li>👤 Riko</li>
+<li>👤 Adji</li>
+<li>👤 Cendy</li>
+<li>👤 Anwar</li>
+<li>👤 Edo</li>
+<li>👤 Fahri</li>
+<li>👤 Rois</li>
+<li>👤 Rehan</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- ALBUM -->
+<div id="album" class="page">
+
+<div class="card">
+<h2>Album WP_PANDAK</h2>
+
+<div class="album">
+
+<img src="https://i.postimg.cc/qqs4YDVb/IMG-20260528-WA0003.jpg">
+
+<img src="https://i.postimg.cc/02yBhHsb/IMG-20260406-WA0006.jpg">
+
+<img src="https://i.postimg.cc/N06DK1cm/motion-photo-5302316334696986866.jpg">
+
+<img src="https://i.postimg.cc/qMWxQmBD/IMG-20260304-WA0018.jpg">
+
+<img src="https://i.postimg.cc/fLWckpCG/IMG-20260221-WA0002.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MEDIA SOSIAL -->
+<div id="sosmed" class="page">
+
+<div class="card">
+<h2>📱 Media Sosial WP_PANDAK</h2>
+<br>
+
+<a class="sosmed-btn instagram"
+href="https://www.instagram.com/wp_pandak?igsh=eGFvbHYwamsxYWpp"
+target="_blank">
+📸 Instagram WP_PANDAK
+</a>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 WP_PANDAK
+</footer>
+
+<script>
+function toggleMenu(){
+document.getElementById("sidebar").classList.toggle("active");
+}
+
+function showPage(pageId){
+
+let pages=document.querySelectorAll(".page");
+
+pages.forEach(page=>{
+page.classList.remove("active");
+});
+
+document.getElementById(pageId).classList.add("active");
+
+document.getElementById("sidebar").classList.remove("active");
+}
+</script>
+
+</body>
+</html>
